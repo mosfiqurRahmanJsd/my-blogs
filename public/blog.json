@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "name": "Exploring the Future of AI",
+    "coverPhoto": "https://picsum.photos/800/400?random=1",
+    "description": "A deep dive into upcoming artificial intelligence trends.",
+    "postedDate": "2025-01-12",
+    "readingTime": 6,
+    "hashtags": ["#AI", "#Technology", "#Future"],
+    "author": {
+      "authorImg": "https://randomuser.me/api/portraits/men/11.jpg",
+      "authorName": "Ethan Brooks"
+    }
+  },
+  {
+    "id": 2,
+    "name": "10 Tips for Better Time Management",
+    "coverPhoto": "https://picsum.photos/800/400?random=2",
+    "description": "Improve your productivity with these simple habits.",
+    "postedDate": "2025-01-18",
+    "readingTime": 4,
+    "hashtags": ["#Productivity", "#TimeManagement"],
+    "author": {
+      "authorImg": "https://randomuser.me/api/portraits/women/21.jpg",
+      "authorName": "Maria Green"
+    }
+  },
+  {
+    "id": 3,
+    "name": "The Ultimate Guide to Web Development",
+    "coverPhoto": "https://picsum.photos/800/400?random=3",
+    "description": "Everything you need to know to become a web developer.",
+    "postedDate": "2025-01-20",
+    "readingTime": 10,
+    "hashtags": ["#WebDev", "#JavaScript", "#Coding"],
+    "author": {
+      "authorImg": "https://randomuser.me/api/portraits/men/31.jpg",
+      "authorName": "Liam Carter"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Healthy Eating on a Budget",
+    "coverPhoto": "https://picsum.photos/800/400?random=4",
+    "description": "How to maintain a healthy diet without overspending.",
+    "postedDate": "2025-01-10",
+    "readingTime": 5,
+    "hashtags": ["#Health", "#Nutrition", "#Budget"],
+    "author": {
+      "authorImg": "https://randomuser.me/api/portraits/women/41.jpg",
+      "authorName": "Sophia Miller"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Traveling the World Solo",
+    "coverPhoto": "https://picsum.photos/800/400?random=5",
+    "description": "Why solo travel may be the best adventure of your life.",
+    "postedDate": "2025-02-01",
+    "readingTime": 7,
+    "hashtags": ["#Travel", "#Adventure", "#SoloTravel"],
+    "author": {
+      "authorImg": "https://randomuser.me/api/portraits/men/51.jpg",
+      "authorName": "Lucas Reed"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Mastering the Art of Photography",
+    "coverPhoto": "https://picsum.photos/800/400?random=6",
+    "description": "Beginner to expert tips for taking stunning photos.",
+    "postedDate": "2025-02-05",
+    "readingTime": 8,
+    "hashtags": ["#Photography", "#Art", "#Creative"],
+    "author": {
+      "authorImg": "https://randomuser.me/api/portraits/women/61.jpg",
+      "authorName": "Chloe Evans"
+    }
+  },
+  {
+    "id": 7,
+    "name": "Building Your First Mobile App",
+    "coverPhoto": "https://picsum.photos/800/400?random=7",
+    "description": "A step-by-step guide to creating mobile applications.",
+    "postedDate": "2025-02-08",
+    "readingTime": 9,
+    "hashtags": ["#MobileApp", "#Development", "#Coding"],
+    "author": {
+      "authorImg": "https://randomuser.me/api/portraits/men/71.jpg",
+      "authorName": "Noah Watson"
+    }
+  },
+  {
+    "id": 8,
+    "name": "How to Start Investing",
+    "coverPhoto": "https://picsum.photos/800/400?random=8",
+    "description": "Simple ways to begin your investment journey.",
+    "postedDate": "2025-02-10",
+    "readingTime": 6,
+    "hashtags": ["#Investing", "#Finance", "#Money"],
+    "author": {
+      "authorImg": "https://randomuser.me/api/portraits/women/81.jpg",
+      "authorName": "Emily Ross"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Creating a Productive Workspace",
+    "coverPhoto": "https://picsum.photos/800/400?random=9",
+    "description": "Design tips for improving focus and comfort.",
+    "postedDate": "2025-02-15",
+    "readingTime": 3,
+    "hashtags": ["#Workspace", "#Productivity", "#Design"],
+    "author": {
+      "authorImg": "https://randomuser.me/api/portraits/men/91.jpg",
+      "authorName": "Oliver Hayes"
+    }
+  },
+  {
+    "id": 10,
+    "name": "The Science of Better Sleep",
+    "coverPhoto": "https://picsum.photos/800/400?random=10",
+    "description": "Understand sleep cycles and how to optimize your rest.",
+    "postedDate": "2025-02-20",
+    "readingTime": 5,
+    "hashtags": ["#Sleep", "#Health", "#Wellness"],
+    "author": {
+      "authorImg": "https://randomuser.me/api/portraits/women/99.jpg",
+      "authorName": "Ava Turner"
+    }
+  }
+]
